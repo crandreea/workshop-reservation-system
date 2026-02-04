@@ -1,0 +1,56 @@
+Workshop Reservation Client
+Client ID: 11
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 11] Starting test scenario for 120 seconds
+[Client 11] ✓ Rezervare reușită: ID=14, Cost=150 RON
+[Client 11] ✓ Plată reușită pentru rezervare 14
+[Client 11] ✓ Rezervare reușită: ID=45, Cost=200 RON
+[Client 11] ✓ Plată reușită pentru rezervare 45
+[Client 11] ✓ Rezervare reușită: ID=57, Cost=200 RON
+[Client 11] ✓ Plată reușită pentru rezervare 57
+[Client 11] ✓ Rezervare reușită: ID=70, Cost=120 RON
+[Client 11] ✓ Plată reușită pentru rezervare 70
+[Client 11] ✓ Rezervare reușită: ID=90, Cost=200 RON
+[Client 11] ✓ Plată reușită pentru rezervare 90
+[Client 11] ✗ Eroare de conexiune (anulare)
+[Client 11] ✓ Rezervare reușită: ID=104, Cost=200 RON
+[Client 11] ✓ Plată reușită pentru rezervare 104
+[Client 11] ✓ Rezervare reușită: ID=131, Cost=150 RON
+[Client 11] ✓ Plată reușită pentru rezervare 131
+[Client 11] ✓ Rezervare reușită: ID=165, Cost=180 RON
+[Client 11] ✓ Plată reușită pentru rezervare 165
+[Client 11] ✓ Rezervare reușită: ID=188, Cost=180 RON
+[Client 11] ✓ Plată reușită pentru rezervare 188
+[Client 11] ✓ Rezervare reușită: ID=206, Cost=200 RON
+[Client 11] ✓ Plată reușită pentru rezervare 206
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] ✗ Eroare de conexiune (rezervare)
+[Client 11] Test completed:
+  Total requests: 31
+  Successful reservations: 10
+  Successful payments: 10
+  Cancelled: 0
+
+[Client 11] Finished.

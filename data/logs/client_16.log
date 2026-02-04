@@ -1,0 +1,53 @@
+Workshop Reservation Client
+Client ID: 16
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 16] Starting test scenario for 120 seconds
+[Client 16] ✓ Rezervare reușită: ID=19, Cost=200 RON
+[Client 16] ✓ Plată reușită pentru rezervare 19
+[Client 16] ✓ Rezervare reușită: ID=32, Cost=150 RON
+[Client 16] ✓ Rezervare reușită: ID=54, Cost=200 RON
+[Client 16] ✓ Plată reușită pentru rezervare 54
+[Client 16] ✓ Rezervare reușită: ID=67, Cost=150 RON
+[Client 16] ✓ Plată reușită pentru rezervare 67
+[Client 16] ✗ Eroare de conexiune (anulare)
+[Client 16] ✓ Rezervare reușită: ID=84, Cost=150 RON
+[Client 16] ✓ Plată reușită pentru rezervare 84
+[Client 16] ✓ Rezervare reușită: ID=99, Cost=150 RON
+[Client 16] ✓ Plată reușită pentru rezervare 99
+[Client 16] ✓ Rezervare reușită: ID=129, Cost=200 RON
+[Client 16] ✓ Rezervare reușită: ID=150, Cost=180 RON
+[Client 16] ✓ Plată reușită pentru rezervare 150
+[Client 16] ✓ Rezervare reușită: ID=162, Cost=200 RON
+[Client 16] ✓ Plată reușită pentru rezervare 162
+[Client 16] ✓ Rezervare reușită: ID=175, Cost=200 RON
+[Client 16] ✓ Plată reușită pentru rezervare 175
+[Client 16] ✓ Rezervare reușită: ID=205, Cost=200 RON
+[Client 16] ✗ Eroare de conexiune (plată)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] ✗ Eroare de conexiune (rezervare)
+[Client 16] Test completed:
+  Total requests: 29
+  Successful reservations: 11
+  Successful payments: 8
+  Cancelled: 0
+
+[Client 16] Finished.

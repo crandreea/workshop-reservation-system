@@ -1,0 +1,55 @@
+Workshop Reservation Client
+Client ID: 18
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 18] Starting test scenario for 120 seconds
+[Client 18] ✓ Rezervare reușită: ID=21, Cost=200 RON
+[Client 18] ✓ Rezervare reușită: ID=33, Cost=120 RON
+[Client 18] ✓ Plată reușită pentru rezervare 33
+[Client 18] ✗ Eroare de conexiune (anulare)
+[Client 18] ✓ Rezervare reușită: ID=68, Cost=150 RON
+[Client 18] ✓ Plată reușită pentru rezervare 68
+[Client 18] ✓ Rezervare reușită: ID=88, Cost=180 RON
+[Client 18] ✓ Plată reușită pentru rezervare 88
+[Client 18] ✓ Rezervare reușită: ID=103, Cost=150 RON
+[Client 18] ✓ Plată reușită pentru rezervare 103
+[Client 18] ✓ Rezervare reușită: ID=130, Cost=180 RON
+[Client 18] ✓ Plată reușită pentru rezervare 130
+[Client 18] ✓ Rezervare reușită: ID=141, Cost=150 RON
+[Client 18] ✓ Plată reușită pentru rezervare 141
+[Client 18] ✓ Rezervare reușită: ID=164, Cost=180 RON
+[Client 18] ✓ Rezervare reușită: ID=181, Cost=180 RON
+[Client 18] ✓ Plată reușită pentru rezervare 181
+[Client 18] ✓ Rezervare reușită: ID=210, Cost=120 RON
+[Client 18] ✓ Plată reușită pentru rezervare 210
+[Client 18] ✓ Rezervare reușită: ID=215, Cost=150 RON
+[Client 18] ✗ Eroare de conexiune (plată)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] ✗ Eroare de conexiune (rezervare)
+[Client 18] Test completed:
+  Total requests: 31
+  Successful reservations: 11
+  Successful payments: 8
+  Cancelled: 0
+
+[Client 18] Finished.

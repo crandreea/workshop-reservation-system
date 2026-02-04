@@ -1,0 +1,51 @@
+Workshop Reservation Client
+Client ID: 20
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 20] Starting test scenario for 120 seconds
+[Client 20] ✓ Rezervare reușită: ID=23, Cost=150 RON
+[Client 20] ✓ Plată reușită pentru rezervare 23
+[Client 20] ✓ Rezervare reușită: ID=40, Cost=150 RON
+[Client 20] ✓ Plată reușită pentru rezervare 40
+[Client 20] ✓ Rezervare reușită: ID=60, Cost=180 RON
+[Client 20] ✓ Plată reușită pentru rezervare 60
+[Client 20] ✓ Rezervare reușită: ID=87, Cost=150 RON
+[Client 20] ✓ Plată reușită pentru rezervare 87
+[Client 20] ✓ Rezervare reușită: ID=114, Cost=120 RON
+[Client 20] ✓ Plată reușită pentru rezervare 114
+[Client 20] ✗ Eroare de conexiune (anulare)
+[Client 20] ✓ Rezervare reușită: ID=138, Cost=150 RON
+[Client 20] ✓ Rezervare reușită: ID=153, Cost=200 RON
+[Client 20] ✓ Plată reușită pentru rezervare 153
+[Client 20] ✓ Rezervare reușită: ID=183, Cost=180 RON
+[Client 20] ✓ Plată reușită pentru rezervare 183
+[Client 20] ✓ Rezervare reușită: ID=193, Cost=200 RON
+[Client 20] ✓ Plată reușită pentru rezervare 193
+[Client 20] ✓ Rezervare reușită: ID=221, Cost=180 RON
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] ✗ Eroare de conexiune (rezervare)
+[Client 20] Test completed:
+  Total requests: 28
+  Successful reservations: 10
+  Successful payments: 8
+  Cancelled: 0
+
+[Client 20] Finished.

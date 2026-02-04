@@ -1,0 +1,56 @@
+Workshop Reservation Client
+Client ID: 14
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 14] Starting test scenario for 120 seconds
+[Client 14] ✓ Rezervare reușită: ID=17, Cost=200 RON
+[Client 14] ✓ Plată reușită pentru rezervare 17
+[Client 14] ✓ Rezervare reușită: ID=26, Cost=200 RON
+[Client 14] ✓ Plată reușită pentru rezervare 26
+[Client 14] ✓ Rezervare reușită: ID=34, Cost=200 RON
+[Client 14] ✓ Rezervare reușită: ID=48, Cost=180 RON
+[Client 14] ✓ Rezervare reușită: ID=65, Cost=180 RON
+[Client 14] ✓ Plată reușită pentru rezervare 65
+[Client 14] ✓ Rezervare reușită: ID=78, Cost=120 RON
+[Client 14] ✓ Plată reușită pentru rezervare 78
+[Client 14] ✓ Rezervare reușită: ID=95, Cost=180 RON
+[Client 14] ✓ Plată reușită pentru rezervare 95
+[Client 14] ✓ Rezervare reușită: ID=111, Cost=200 RON
+[Client 14] ✓ Plată reușită pentru rezervare 111
+[Client 14] ✓ Rezervare reușită: ID=127, Cost=150 RON
+[Client 14] ✓ Plată reușită pentru rezervare 127
+[Client 14] ✓ Rezervare reușită: ID=143, Cost=150 RON
+[Client 14] ✓ Plată reușită pentru rezervare 143
+[Client 14] ✓ Rezervare reușită: ID=148, Cost=200 RON
+[Client 14] ✓ Plată reușită pentru rezervare 148
+[Client 14] ✗ Eroare de conexiune (anulare)
+[Client 14] ✓ Rezervare reușită: ID=179, Cost=120 RON
+[Client 14] ✓ Rezervare reușită: ID=203, Cost=180 RON
+[Client 14] ✗ Eroare de conexiune (plată)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] ✗ Eroare de conexiune (rezervare)
+[Client 14] Test completed:
+  Total requests: 31
+  Successful reservations: 13
+  Successful payments: 9
+  Cancelled: 0
+
+[Client 14] Finished.

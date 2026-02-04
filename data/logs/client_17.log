@@ -1,0 +1,56 @@
+Workshop Reservation Client
+Client ID: 17
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 17] Starting test scenario for 120 seconds
+[Client 17] ✓ Rezervare reușită: ID=20, Cost=150 RON
+[Client 17] ✓ Plată reușită pentru rezervare 20
+[Client 17] ✓ Rezervare reușită: ID=37, Cost=150 RON
+[Client 17] ✓ Plată reușită pentru rezervare 37
+[Client 17] ✓ Rezervare reușită: ID=62, Cost=180 RON
+[Client 17] ✓ Plată reușită pentru rezervare 62
+[Client 17] ✓ Rezervare reușită: ID=85, Cost=180 RON
+[Client 17] ✓ Plată reușită pentru rezervare 85
+[Client 17] ✓ Rezervare reușită: ID=106, Cost=150 RON
+[Client 17] ✓ Plată reușită pentru rezervare 106
+[Client 17] ✓ Rezervare reușită: ID=117, Cost=200 RON
+[Client 17] ✓ Rezervare reușită: ID=132, Cost=120 RON
+[Client 17] ✓ Plată reușită pentru rezervare 132
+[Client 17] ✓ Rezervare reușită: ID=163, Cost=150 RON
+[Client 17] ✓ Plată reușită pentru rezervare 163
+[Client 17] ✗ Eroare de conexiune (anulare)
+[Client 17] ✓ Rezervare reușită: ID=176, Cost=200 RON
+[Client 17] ✓ Rezervare reușită: ID=198, Cost=180 RON
+[Client 17] ✓ Plată reușită pentru rezervare 198
+[Client 17] ✓ Rezervare reușită: ID=208, Cost=150 RON
+[Client 17] ✓ Plată reușită pentru rezervare 208
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] ✗ Eroare de conexiune (rezervare)
+[Client 17] Test completed:
+  Total requests: 32
+  Successful reservations: 11
+  Successful payments: 9
+  Cancelled: 0
+
+[Client 17] Finished.

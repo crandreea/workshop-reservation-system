@@ -1,0 +1,56 @@
+Workshop Reservation Client
+Client ID: 3
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 3] Starting test scenario for 120 seconds
+[Client 3] ✓ Rezervare reușită: ID=6, Cost=200 RON
+[Client 3] ✓ Plată reușită pentru rezervare 6
+[Client 3] ✓ Rezervare reușită: ID=25, Cost=180 RON
+[Client 3] ✓ Plată reușită pentru rezervare 25
+[Client 3] ✓ Rezervare reușită: ID=47, Cost=150 RON
+[Client 3] ✓ Rezervare reușită: ID=59, Cost=180 RON
+[Client 3] ✓ Plată reușită pentru rezervare 59
+[Client 3] ✓ Rezervare reușită: ID=91, Cost=150 RON
+[Client 3] ✓ Plată reușită pentru rezervare 91
+[Client 3] ✓ Rezervare reușită: ID=109, Cost=200 RON
+[Client 3] ✓ Plată reușită pentru rezervare 109
+[Client 3] ✓ Rezervare reușită: ID=116, Cost=200 RON
+[Client 3] ✓ Plată reușită pentru rezervare 116
+[Client 3] ✓ Rezervare reușită: ID=122, Cost=120 RON
+[Client 3] ✓ Plată reușită pentru rezervare 122
+[Client 3] ✗ Eroare de conexiune (anulare)
+[Client 3] ✓ Rezervare reușită: ID=145, Cost=150 RON
+[Client 3] ✓ Plată reușită pentru rezervare 145
+[Client 3] ✓ Rezervare reușită: ID=168, Cost=120 RON
+[Client 3] ✓ Plată reușită pentru rezervare 168
+[Client 3] ✓ Rezervare reușită: ID=189, Cost=150 RON
+[Client 3] ✓ Plată reușită pentru rezervare 189
+[Client 3] ✓ Rezervare reușită: ID=202, Cost=200 RON
+[Client 3] ✓ Plată reușită pentru rezervare 202
+[Client 3] ✓ Rezervare reușită: ID=214, Cost=180 RON
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] ✗ Eroare de conexiune (rezervare)
+[Client 3] Test completed:
+  Total requests: 30
+  Successful reservations: 13
+  Successful payments: 11
+  Cancelled: 0
+
+[Client 3] Finished.

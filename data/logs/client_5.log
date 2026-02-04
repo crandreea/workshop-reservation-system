@@ -1,0 +1,49 @@
+Workshop Reservation Client
+Client ID: 5
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 5] Starting test scenario for 120 seconds
+[Client 5] ✓ Rezervare reușită: ID=8, Cost=150 RON
+[Client 5] ✓ Plată reușită pentru rezervare 8
+[Client 5] ✓ Rezervare reușită: ID=27, Cost=180 RON
+[Client 5] ✓ Plată reușită pentru rezervare 27
+[Client 5] ✓ Rezervare reușită: ID=51, Cost=200 RON
+[Client 5] ✓ Rezervare reușită: ID=83, Cost=120 RON
+[Client 5] ✓ Plată reușită pentru rezervare 83
+[Client 5] ✓ Rezervare reușită: ID=112, Cost=180 RON
+[Client 5] ✓ Rezervare reușită: ID=124, Cost=180 RON
+[Client 5] ✓ Plată reușită pentru rezervare 124
+[Client 5] ✓ Rezervare reușită: ID=155, Cost=150 RON
+[Client 5] ✓ Plată reușită pentru rezervare 155
+[Client 5] ✓ Rezervare reușită: ID=169, Cost=120 RON
+[Client 5] ✓ Plată reușită pentru rezervare 169
+[Client 5] ✓ Rezervare reușită: ID=190, Cost=150 RON
+[Client 5] ✓ Rezervare reușită: ID=218, Cost=150 RON
+[Client 5] ✗ Eroare de conexiune (plată)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] ✗ Eroare de conexiune (rezervare)
+[Client 5] Test completed:
+  Total requests: 28
+  Successful reservations: 10
+  Successful payments: 6
+  Cancelled: 0
+
+[Client 5] Finished.

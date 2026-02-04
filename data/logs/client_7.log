@@ -1,0 +1,50 @@
+Workshop Reservation Client
+Client ID: 7
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 7] Starting test scenario for 120 seconds
+[Client 7] ✓ Rezervare reușită: ID=10, Cost=200 RON
+[Client 7] ✓ Rezervare reușită: ID=36, Cost=200 RON
+[Client 7] ✓ Rezervare reușită: ID=61, Cost=120 RON
+[Client 7] ✓ Plată reușită pentru rezervare 61
+[Client 7] ✓ Rezervare reușită: ID=74, Cost=120 RON
+[Client 7] ✓ Plată reușită pentru rezervare 74
+[Client 7] ✗ Eroare de conexiune (anulare)
+[Client 7] ✓ Rezervare reușită: ID=101, Cost=150 RON
+[Client 7] ✓ Rezervare reușită: ID=135, Cost=200 RON
+[Client 7] ✓ Plată reușită pentru rezervare 135
+[Client 7] ✓ Rezervare reușită: ID=166, Cost=150 RON
+[Client 7] ✓ Plată reușită pentru rezervare 166
+[Client 7] ✓ Rezervare reușită: ID=180, Cost=200 RON
+[Client 7] ✓ Plată reușită pentru rezervare 180
+[Client 7] ✓ Rezervare reușită: ID=201, Cost=120 RON
+[Client 7] ✓ Plată reușită pentru rezervare 201
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] ✗ Eroare de conexiune (rezervare)
+[Client 7] Test completed:
+  Total requests: 29
+  Successful reservations: 9
+  Successful payments: 6
+  Cancelled: 0
+
+[Client 7] Finished.

@@ -1,0 +1,54 @@
+Workshop Reservation Client
+Client ID: 4
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 4] Starting test scenario for 120 seconds
+[Client 4] ✓ Rezervare reușită: ID=7, Cost=180 RON
+[Client 4] ✓ Plată reușită pentru rezervare 7
+[Client 4] ✓ Rezervare reușită: ID=28, Cost=200 RON
+[Client 4] ✓ Plată reușită pentru rezervare 28
+[Client 4] ✓ Rezervare reușită: ID=41, Cost=120 RON
+[Client 4] ✓ Plată reușită pentru rezervare 41
+[Client 4] ✓ Rezervare reușită: ID=50, Cost=150 RON
+[Client 4] ✓ Plată reușită pentru rezervare 50
+[Client 4] ✓ Rezervare reușită: ID=82, Cost=120 RON
+[Client 4] ✓ Plată reușită pentru rezervare 82
+[Client 4] ✓ Rezervare reușită: ID=98, Cost=200 RON
+[Client 4] ✓ Plată reușită pentru rezervare 98
+[Client 4] ✓ Rezervare reușită: ID=123, Cost=200 RON
+[Client 4] ✓ Rezervare reușită: ID=142, Cost=150 RON
+[Client 4] ✓ Plată reușită pentru rezervare 142
+[Client 4] ✓ Rezervare reușită: ID=159, Cost=200 RON
+[Client 4] ✓ Plată reușită pentru rezervare 159
+[Client 4] ✓ Rezervare reușită: ID=178, Cost=120 RON
+[Client 4] ✓ Plată reușită pentru rezervare 178
+[Client 4] ✓ Rezervare reușită: ID=196, Cost=150 RON
+[Client 4] ✗ Eroare de conexiune (plată)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] ✗ Eroare de conexiune (rezervare)
+[Client 4] Test completed:
+  Total requests: 30
+  Successful reservations: 11
+  Successful payments: 9
+  Cancelled: 0
+
+[Client 4] Finished.

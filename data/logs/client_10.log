@@ -1,0 +1,48 @@
+Workshop Reservation Client
+Client ID: 10
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 10] Starting test scenario for 120 seconds
+[Client 10] ✓ Rezervare reușită: ID=13, Cost=120 RON
+[Client 10] ✓ Plată reușită pentru rezervare 13
+[Client 10] ✓ Rezervare reușită: ID=35, Cost=180 RON
+[Client 10] ✓ Plată reușită pentru rezervare 35
+[Client 10] ✓ Rezervare reușită: ID=55, Cost=180 RON
+[Client 10] ✓ Rezervare reușită: ID=64, Cost=150 RON
+[Client 10] ✓ Plată reușită pentru rezervare 64
+[Client 10] ✗ Eroare de conexiune (anulare)
+[Client 10] ✓ Rezervare reușită: ID=81, Cost=200 RON
+[Client 10] ✓ Plată reușită pentru rezervare 81
+[Client 10] ✓ Rezervare reușită: ID=108, Cost=120 RON
+[Client 10] ✓ Rezervare reușită: ID=134, Cost=150 RON
+[Client 10] ✓ Rezervare reușită: ID=156, Cost=200 RON
+[Client 10] ✓ Plată reușită pentru rezervare 156
+[Client 10] ✓ Rezervare reușită: ID=182, Cost=200 RON
+[Client 10] ✓ Plată reușită pentru rezervare 182
+[Client 10] ✓ Rezervare reușită: ID=192, Cost=200 RON
+[Client 10] ✓ Plată reușită pentru rezervare 192
+[Client 10] ✓ Rezervare reușită: ID=217, Cost=120 RON
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] ✗ Eroare de conexiune (rezervare)
+[Client 10] Test completed:
+  Total requests: 26
+  Successful reservations: 11
+  Successful payments: 7
+  Cancelled: 0
+
+[Client 10] Finished.

@@ -1,0 +1,51 @@
+Workshop Reservation Client
+Client ID: 9
+Server: 127.0.0.1:8080
+Duration: 120 seconds
+========================================
+
+[Client 9] Starting test scenario for 120 seconds
+[Client 9] ✓ Rezervare reușită: ID=12, Cost=120 RON
+[Client 9] ✓ Rezervare reușită: ID=29, Cost=200 RON
+[Client 9] ✓ Plată reușită pentru rezervare 29
+[Client 9] ✓ Rezervare reușită: ID=38, Cost=180 RON
+[Client 9] ✓ Plată reușită pentru rezervare 38
+[Client 9] ✓ Rezervare reușită: ID=63, Cost=180 RON
+[Client 9] ✓ Plată reușită pentru rezervare 63
+[Client 9] ✓ Rezervare reușită: ID=75, Cost=180 RON
+[Client 9] ✓ Plată reușită pentru rezervare 75
+[Client 9] ✓ Rezervare reușită: ID=86, Cost=150 RON
+[Client 9] ✓ Rezervare reușită: ID=110, Cost=150 RON
+[Client 9] ✓ Rezervare reușită: ID=119, Cost=150 RON
+[Client 9] ✓ Plată reușită pentru rezervare 119
+[Client 9] ✓ Rezervare reușită: ID=137, Cost=200 RON
+[Client 9] ✓ Rezervare reușită: ID=147, Cost=200 RON
+[Client 9] ✓ Plată reușită pentru rezervare 147
+[Client 9] ✓ Rezervare reușită: ID=172, Cost=120 RON
+[Client 9] ✓ Rezervare reușită: ID=194, Cost=120 RON
+[Client 9] ✓ Plată reușită pentru rezervare 194
+[Client 9] ✓ Rezervare reușită: ID=213, Cost=150 RON
+[Client 9] ✗ Eroare de conexiune (plată)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] ✗ Eroare de conexiune (rezervare)
+[Client 9] Test completed:
+  Total requests: 29
+  Successful reservations: 13
+  Successful payments: 7
+  Cancelled: 0
+
+[Client 9] Finished.
